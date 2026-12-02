@@ -44,4 +44,4 @@ window.REGISTRATION_POST_URL = "https://script.google.com/macros/s/AKfycbyf_DQeE
  * MUST equal SAKSHYA_REQUIRED in the Apps Script (Code.gs). Change both, then
  * deploy a new Apps Script version and upload this file.
  */
-window.SAKSHYA_REQUIRED = true;
+window.SAKSHYA_REQUIRED = false;
